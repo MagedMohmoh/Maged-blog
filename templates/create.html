@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block content %}
+<form method="POST">
+  <div class="form-group">
+    <label for="exampleFormControlInput1">Title</label>
+    <input type="text" name="title" class="form-control" id="exampleFormControlInput1" placeholder="ENTER TITLE">
+  </div>
+
+  <div class="form-group">
+    <label for="exampleFormControlTextarea1">Content</label>
+    <textarea name="content"   class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+    <button type="submit" class="btn btn-primary">Submit</button>
+  </div>
+</form>
+{% endblock %}
